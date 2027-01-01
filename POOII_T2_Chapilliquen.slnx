@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="POOII_T2_Chapilliquen/POOII_T2_Chapilliquen.csproj" />
+  <Project Path="POOII_T2_Chapilliquen.BE/POOII_T2_Chapilliquen.BE.csproj" />
+  <Project Path="POOII_T2_Chapilliquen.DAL/POOII_T2_Chapilliquen.DAL.csproj" />
+  <Project Path="POOII_T2_Chapilliquen.BL/POOII_T2_Chapilliquen.BL.csproj" />
+</Solution>

@@ -1,0 +1,54 @@
+@model IEnumerable<POOII_T2_Chapilliquen.BE.Curso>
+
+@{
+    ViewData["Title"] = "Cursos";
+}
+
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <h2>Lista de Cursos</h2>
+
+    <a asp-action="Create" class="btn btn-primary">
+        + Nuevo Curso
+    </a>
+</div>
+
+<div class="card shadow-sm">
+    <div class="card-body">
+
+        <table class="table table-bordered table-hover mb-0">
+            <thead class="table-dark">
+                <tr>
+                    <th>Nombre</th>
+                    <th>Créditos</th>
+                    <th>Ciclo</th>
+                    <th style="width: 180px;">Acciones</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                @foreach (var item in Model)
+                {
+                    <tr>
+                        <td>@item.Nombre</td>
+                        <td>@item.Creditos</td>
+                        <td>@item.Ciclo</td>
+                        <td>
+                            <a asp-action="Edit"
+                               asp-route-id="@item.IdCurso"
+                               class="btn btn-warning btn-sm">
+                                Editar
+                            </a>
+
+                            <a asp-action="Delete"
+                               asp-route-id="@item.IdCurso"
+                               class="btn btn-danger btn-sm">
+                                Eliminar
+                            </a>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+
+    </div>
+</div>

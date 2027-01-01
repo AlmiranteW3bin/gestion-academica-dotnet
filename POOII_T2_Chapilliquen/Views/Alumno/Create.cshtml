@@ -1,0 +1,95 @@
+@model POOII_T2_Chapilliquen.BE.Alumno
+
+@{
+    ViewData["Title"] = "Nuevo Alumno";
+}
+
+<h2>Nuevo Alumno</h2>
+
+<div class="card shadow-sm mt-3">
+    <div class="card-body">
+
+        <form asp-action="Create">
+
+            <div class="mb-3">
+                <label asp-for="Nombre" class="form-label">
+                    Nombre
+                </label>
+
+                <input asp-for="Nombre" class="form-control" />
+
+                <span asp-validation-for="Nombre"
+                      class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Apellido" class="form-label">
+                    Apellido
+                </label>
+
+                <input asp-for="Apellido" class="form-control" />
+
+                <span asp-validation-for="Apellido"
+                      class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Edad" class="form-label">
+                    Edad
+                </label>
+
+                <input asp-for="Edad"
+                       class="form-control"
+                       type="number" />
+
+                <span asp-validation-for="Edad"
+                      class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Correo" class="form-label">
+                    Correo
+                </label>
+
+                <input asp-for="Correo"
+                       class="form-control"
+                       type="email" />
+
+                <span asp-validation-for="Correo"
+                      class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="IdCurso" class="form-label">
+                    Curso
+                </label>
+
+                <select asp-for="IdCurso"
+                        asp-items="ViewBag.Cursos"
+                        class="form-select">
+                    <option value="">Seleccione un curso</option>
+                </select>
+
+                <span asp-validation-for="IdCurso"
+                      class="text-danger"></span>
+            </div>
+
+            <button type="submit" class="btn btn-warning">
+                Guardar
+            </button>
+
+            <a asp-action="Index"
+               class="btn btn-secondary">
+                Cancelar
+            </a>
+
+        </form>
+
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

@@ -1,0 +1,60 @@
+@model POOII_T2_Chapilliquen.BE.Curso
+
+@{
+    ViewData["Title"] = "Eliminar Curso";
+}
+
+<h2>Eliminar Curso</h2>
+
+<div class="card shadow-sm mt-3">
+
+    <div class="card-body">
+
+        <div class="alert alert-danger">
+            ¿Está seguro de eliminar este curso?
+        </div>
+
+        <dl class="row">
+
+            <dt class="col-sm-3">
+                Nombre
+            </dt>
+
+            <dd class="col-sm-9">
+                @Model.Nombre
+            </dd>
+
+            <dt class="col-sm-3">
+                Créditos
+            </dt>
+
+            <dd class="col-sm-9">
+                @Model.Creditos
+            </dd>
+
+            <dt class="col-sm-3">
+                Ciclo
+            </dt>
+
+            <dd class="col-sm-9">
+                @Model.Ciclo
+            </dd>
+
+        </dl>
+
+        <form asp-action="Delete">
+
+            <input type="hidden" asp-for="IdCurso" />
+
+            <button type="submit" class="btn btn-danger">
+                Eliminar
+            </button>
+
+            <a asp-action="Index" class="btn btn-secondary">
+                Cancelar
+            </a>
+
+        </form>
+
+    </div>
+</div>

@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\POOII_T2_Chapilliquen.BE\POOII_T2_Chapilliquen.BE.csproj" />
+    <ProjectReference Include="..\POOII_T2_Chapilliquen.DAL\POOII_T2_Chapilliquen.DAL.csproj" />
+    <ProjectReference Include="..\POOII_T2_Chapilliquen.BL\POOII_T2_Chapilliquen.BL.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="10.0.10">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+  </ItemGroup>
+</Project>
